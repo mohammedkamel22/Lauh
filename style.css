@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+/* إعدادات عامة للصفحة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    direction: rtl;
+    background-color: #f4f7f6; /* لون الخلفية الفاتح */
+    color: #333333; /* لون النص الأساسي */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ---------------- أزرار عامة ---------------- */
+.btn-primary {
+    background-color: #1a237e; /* أزرق غامق */
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: #283593; /* أزرق أفتح قليلاً عند المرور بالماوس */
+}
+
+.btn-outline {
+    border: 1px solid #1a237e;
+    color: #1a237e;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    background: transparent;
+}
+
+/* ---------------- الصفحة الرئيسية ---------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #f4f7f6;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.hero-section {
+    display: flex;
+    padding: 50px;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #1a237e;
+}
+
+.hero-content p {
+    color: #777777; /* لون رمادي للنصوص الفرعية */
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+.section-title {
+    text-align: center;
+    margin: 50px 0 30px;
+    font-size: 1.8rem;
+}
+
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 50px 50px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    flex: 1;
+    max-width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ---------------- لوحة التحكم ---------------- */
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #ffffff;
+    padding: 20px;
+    border-left: 1px solid #e0e0e0;
+}
+
+.sidebar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1a237e;
+    margin-bottom: 40px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #777777;
+    cursor: pointer;
+}
+
+.sidebar ul li.active {
+    background-color: #283593;
+    color: #ffffff;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px 40px;
+    overflow-y: auto;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.search-bar input {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    width: 400px;
+}
+
+.welcome-banner {
+    background: #1a237e;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* ---------------- شاشة المذاكرة والبطاقات ---------------- */
+.study-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #f4f7f6;
+}
+
+.progress-container {
+    padding: 0 50px;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #1a237e;
+    border-radius: 4px;
+    width: 72%;
+}
+
+.flashcard-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.flashcard-question {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.difficulty-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-diff {
+    padding: 10px 30px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+}
+
+/* ألوان أزرار التقييم المباشرة (طريقة مبسطة) */
+.btn-diff.again { 
+    color: #c62828; /* لون أحمر */
+    border-color: #c62828; 
+}
+.btn-diff.hard { 
+    color: #f57c00; /* لون برتقالي */
+    border-color: #f57c00; 
+}
+.btn-diff.good { 
+    color: #1a237e; /* لون أزرق */
+    border-color: #1a237e; 
+}
+.btn-diff.easy { 
+    color: #2e7d32; /* لون أخضر */
+    border-color: #2e7d32; 
+}
+
+.detailed-answer {
+    text-align: right;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0; /* خط فاصل رمادي */
+}
+
+.detailed-answer ul {
+    list-style-position: inside;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.detailed-answer img {
+    width: 100%;
+    border-radius: 10px;
+}
